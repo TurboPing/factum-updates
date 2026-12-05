@@ -1,9 +1,11 @@
 # Turns the package in eingang/ into a GitHub release.
 #
-# The maintainer pushes eingang/Factum.apk and eingang/factum-update.json.
-# This workflow checks the SHA-256 and size against the JSON and creates
-# the release named in its "tag" field, marked as the latest one. The app
-# reads releases/latest/download/factum-update.json.
+# The maintainer pushes eingang/Factum.apk and eingang/factum-update.json,
+# and optionally more packages (desktop) listed in the JSON under "files"
+# as {"name", "sha256", "size"}. This workflow checks the SHA-256 and size
+# of every file against the JSON and creates the release named in its
+# "tag" field, marked as the latest one. The app reads
+# releases/latest/download/factum-update.json.
 name: Release
 
 on:
@@ -41,6 +43,20 @@ jobs:
           [ "$(jq -r .apk "$J")" = "Factum.apk" ] || { echo "::error::apk muss Factum.apk heissen"; exit 1; }
           echo "$SHA  $A" | sha256sum -c -
           [ "$(stat -c %s "$A")" = "$SIZE" ] || { echo "::error::Grösse stimmt nicht"; exit 1; }
+          # More packages, each checked like the APK.
+          : > extra.txt
+          : > sums.txt
+          echo "$SHA  Factum.apk" >> sums.txt
+          for i in $(jq -r '(.files // []) | keys[]' "$J"); do
+            F=$(jq -r ".files[$i].name" "$J")
+            [[ "$F" =~ ^[A-Za-z0-9._-]+$ ]] || { echo "::error::Ungültiger Dateiname $F"; exit 1; }
+            FS=$(jq -r ".files[$i].sha256" "$J")
+            FZ=$(jq -r ".files[$i].size" "$J")
+            echo "$FS  eingang/$F" | sha256sum -c -
+            [ "$(stat -c %s "eingang/$F")" = "$FZ" ] || { echo "::error::Grösse von $F stimmt nicht"; exit 1; }
+            echo "eingang/$F" >> extra.txt
+            echo "$FS  $F" >> sums.txt
+          done
           echo "tag=$TAG" >> "$GITHUB_OUTPUT"
           echo "name=$NAME" >> "$GITHUB_OUTPUT"
           echo "sha=$SHA" >> "$GITHUB_OUTPUT"
@@ -58,9 +74,13 @@ jobs:
             exit 0
           fi
           NOTES=$(jq -r '.notes // ""' eingang/factum-update.json)
+          cp sums.txt SHA256SUMS.txt
+          mapfile -t EXTRA < extra.txt
           gh release create "$TAG" eingang/Factum.apk eingang/factum-update.json \
+            "${EXTRA[@]}" SHA256SUMS.txt \
             --target "$GITHUB_SHA" --latest \
             --title "Factum $NAME" \
             --notes "$NOTES
 
-          SHA-256 von Factum.apk: $SHA"
+          SHA-256-Prüfsummen:
+          $(sed 's/^/    /' sums.txt)"
