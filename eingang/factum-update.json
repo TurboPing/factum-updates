@@ -1,10 +1,27 @@
 {
-  "versionCode": 88,
-  "versionName": "0.2.88",
-  "tag": "v0.2.88",
+  "versionCode": 127,
+  "versionName": "0.2.127",
+  "tag": "v0.2.127",
   "apk": "Factum.apk",
-  "sha256": "fc16523a339d2bd24f9dbad7a0917161732802bc2e20a707424267f60e17a67d",
-  "size": 28048596,
+  "sha256": "7590b4a82d703b85be034811b0f5f36fb59af7d1c082a8219f12c9cc01d3207a",
+  "size": 28633133,
   "date": "2026-12-05",
-  "notes": "Kleines Update zum Ausprobieren des Update-Fensters. An der App ändert sich nichts."
+  "notes": "Vorbereitung für die Wear-OS-Uhr. Die Zurück-Taste erreicht nun auch Unterseiten. Schlummern aus einer Benachrichtigung wird beim Öffnen der App übernommen. Hinweise verdecken die Knöpfe am unteren Rand nicht mehr. Bessere Bedienung mit Tastatur und Bildschirmleser. Neu im selben Release: Factum für macOS, Windows und Linux (noch unsigniert).",
+  "files": [
+    {
+      "name": "Factum-0.2.127-linux-x64.tar.gz",
+      "sha256": "d32d33d50c18696d3c973985856e85a36da386472c46f7fda16ecd446b9ab37b",
+      "size": 14937583
+    },
+    {
+      "name": "Factum-0.2.127-macos.dmg",
+      "sha256": "9170a6e2ef994798d40f4c6a84ffb986331c9cd6d86e54864c8e9f96f719282d",
+      "size": 29816844
+    },
+    {
+      "name": "Factum-0.2.127-windows-x64.zip",
+      "sha256": "87454f839e954cbb90c9e6f6bdf8c46236508017a90d794e83a46af12d0dedd6",
+      "size": 17526830
+    }
+  ]
 }
