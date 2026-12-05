@@ -1,1 +1,10 @@
-{"versionCode": 67, "versionName": "0.2.67", "tag": "v0.2.67", "apk": "Factum.apk", "sha256": "95e4ecdbc895097246cd1f188eca54e6623f3900dda827f9cb66e97bbc56ca84", "size": 27982724, "date": "2026-12-05", "notes": "Neu: Factum-Logo. «Andere Zeit» mit einer späteren Uhrzeit verschiebt die Erinnerung und die fällige Zeit, statt einen Eintrag zu erzeugen. Schriften kleiner und Uhrzeit im Ring mit mehr Abstand. Update-Prüfung bei der originalen Quelle mit Benachrichtigung, Installation per Tipp und Neustart danach."}
+{
+  "versionCode": 76,
+  "versionName": "0.2.76",
+  "tag": "v0.2.76",
+  "apk": "Factum.apk",
+  "sha256": "462cd1acddcbe6f49da050426ccd2b40b5d261602be6f12a04b4e405e29f23e4",
+  "size": 28048600,
+  "date": "2026-12-05",
+  "notes": "Neu: Update-Fenster in der App mit Fortschritt beim Herunterladen und Installieren. «Heute» zeigt die Zeit bis zur nächsten Dosis («in 2 Std. 15 Min.» oder «seit 25 Min. fällig»), der Ring füllt sich bis zur Fälligkeit und bewegt sich sanft. Profildatei standardmässig in der Gerätesicherung, auf Wunsch zusätzlich in einem eigenen Ordner, auch in der Cloud."
+}
