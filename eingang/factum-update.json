@@ -1,10 +1,10 @@
 {
-  "versionCode": 87,
-  "versionName": "0.2.87",
-  "tag": "v0.2.87",
+  "versionCode": 88,
+  "versionName": "0.2.88",
+  "tag": "v0.2.88",
   "apk": "Factum.apk",
-  "sha256": "b5aec5cb2cccf4987f80651feb473cc5c804be92165d9ca87e76a7e08f96f6b6",
+  "sha256": "fc16523a339d2bd24f9dbad7a0917161732802bc2e20a707424267f60e17a67d",
   "size": 28048596,
   "date": "2026-12-05",
-  "notes": "Factum sucht jetzt nach jedem Entsperren nach einer neuen Version; das Update-Fenster erscheint gleich. Dazu die Korrekturen aus 0.2.84: Beim Sperren schliessen sich alle offenen Fenster, «Profil löschen» und Exporte wirken nur im Profil, in dem sie gestartet wurden."
+  "notes": "Kleines Update zum Ausprobieren des Update-Fensters. An der App ändert sich nichts."
 }
