@@ -1,10 +1,10 @@
 {
-  "versionCode": 84,
-  "versionName": "0.2.84",
-  "tag": "v0.2.84",
+  "versionCode": 87,
+  "versionName": "0.2.87",
+  "tag": "v0.2.87",
   "apk": "Factum.apk",
-  "sha256": "8a8edcb39094df82ed018eb2d1d56997f1415494575fa813fcfa002f338b57cb",
+  "sha256": "b5aec5cb2cccf4987f80651feb473cc5c804be92165d9ca87e76a7e08f96f6b6",
   "size": 28048596,
   "date": "2026-12-05",
-  "notes": "Korrekturen: Beim Sperren schliessen sich alle offenen Fenster. «Profil löschen» und Exporte wirken nur noch im Profil, in dem sie gestartet wurden, und nicht mehr nach dem Sperren. Die Frage zum eigenen Ordner kommt vor dem Update-Fenster."
+  "notes": "Factum sucht jetzt nach jedem Entsperren nach einer neuen Version; das Update-Fenster erscheint gleich. Dazu die Korrekturen aus 0.2.84: Beim Sperren schliessen sich alle offenen Fenster, «Profil löschen» und Exporte wirken nur im Profil, in dem sie gestartet wurden."
 }
