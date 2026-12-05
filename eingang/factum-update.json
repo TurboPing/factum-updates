@@ -1,10 +1,10 @@
 {
-  "versionCode": 76,
-  "versionName": "0.2.76",
-  "tag": "v0.2.76",
+  "versionCode": 84,
+  "versionName": "0.2.84",
+  "tag": "v0.2.84",
   "apk": "Factum.apk",
-  "sha256": "462cd1acddcbe6f49da050426ccd2b40b5d261602be6f12a04b4e405e29f23e4",
-  "size": 28048600,
+  "sha256": "8a8edcb39094df82ed018eb2d1d56997f1415494575fa813fcfa002f338b57cb",
+  "size": 28048596,
   "date": "2026-12-05",
-  "notes": "Neu: Update-Fenster in der App mit Fortschritt beim Herunterladen und Installieren. «Heute» zeigt die Zeit bis zur nächsten Dosis («in 2 Std. 15 Min.» oder «seit 25 Min. fällig»), der Ring füllt sich bis zur Fälligkeit und bewegt sich sanft. Profildatei standardmässig in der Gerätesicherung, auf Wunsch zusätzlich in einem eigenen Ordner, auch in der Cloud."
+  "notes": "Korrekturen: Beim Sperren schliessen sich alle offenen Fenster. «Profil löschen» und Exporte wirken nur noch im Profil, in dem sie gestartet wurden, und nicht mehr nach dem Sperren. Die Frage zum eigenen Ordner kommt vor dem Update-Fenster."
 }
