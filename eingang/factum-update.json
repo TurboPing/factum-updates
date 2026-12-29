@@ -1,10 +1,10 @@
 {
-  "versionCode": 202,
-  "versionName": "0.2.202",
-  "tag": "v0.2.202",
+  "versionCode": 211,
+  "versionName": "0.2.211",
+  "tag": "v0.2.211",
   "apk": "Factum.apk",
-  "sha256": "fcb882125a07b86c854412d6c9de0f52a6ee419c408f8fe2ffe4ef54a31008cc",
-  "size": 28735301,
-  "date": "2026-12-08",
-  "notes": "Die Tastatur verdeckt Eingabefelder nicht mehr, etwa die Notiz einer Verletzung. Der Auszug kommt mit Anhang im Mailprogramm an. Eine geplante Dosis gilt für den ganzen Tag, nicht mehr für eine genaue Uhrzeit; Auswertung und Auszug zeigen «am geplanten Tag». Für Auszüge lässt sich ein eigenes Passwort setzen, speichern und später ändern. Auf «Heute» gibt es Knöpfe, um den Lieferanten und einen Kontakt anzurufen. Werte stehen in allen Listen rechtsbündig."
+  "sha256": "09e3a51896aace2b768dd3e7e04ab699b736782740aaea57d009c039d1933d50",
+  "size": 32973218,
+  "date": "2026-12-29",
+  "notes": "Neu: Packung scannen, Charge finden, mehrere Dosen pro Medikament, Reaktion nach einer Einnahme. Vergangene Tage im Tagebuch öffnen mit ihrem Datum. Factum fragt täglich nach offenen Dosen und nach Verletzungen, bis du antwortest. «Meine Daten» zeigt, wo deine Daten liegen, mit früheren Ständen im eigenen Ordner, vollständigem Export und Notfallkarte. Passwörter werden strenger geprüft, und die Verschlüsselung lässt sich erneuern. Android fragt beim ersten Scan oder Foto nach der Kamera."
 }
