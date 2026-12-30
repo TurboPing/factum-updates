@@ -1,10 +1,10 @@
 {
-  "versionCode": 214,
-  "versionName": "0.2.214",
-  "tag": "v0.2.214",
+  "versionCode": 226,
+  "versionName": "0.2.226",
+  "tag": "v0.2.226",
   "apk": "Factum.apk",
-  "sha256": "99b088fcbcfd91989c06a02e1e6be44880d958315199bcf774790c369d04cebd",
-  "size": 32973218,
-  "date": "2026-12-29",
-  "notes": "«Schmerz im Verlauf» zeigt jetzt die ganze Zeit einer Verletzung: jeden Eintrag mit Datum und Wert, auch mehrere an einem Tag, bis zum Tag, an dem sie abgeheilt ist. «Abgeheilt» steht neu auch in der Zeitleiste. Öffnest du eine Verletzung aus einem vergangenen Tag im Tagebuch, nennt der Knopf diesen Tag. Bestehende Verletzungen zeigen den Verlauf ohne neue Eingabe."
+  "sha256": "8cc8305a078d3e2faec0bfd6dc72fbd74a97aa4d1f7fb90c9e72fcb7fc0e7c6d",
+  "size": 32396874,
+  "date": "2026-12-30",
+  "notes": "Factum hat ein neues Aussehen, hell und dunkel, und ein neues App-Symbol: ein Tropfen auf Gelb. Deine Daten bleiben unverändert. «Heute» zeigt die wichtigste Aufgabe zuvorderst; fällige Dosen und Verletzungen beantwortest du mit einem Tipp. Neu: Knopf «Notfall» zuoberst auf «Heute», «Mehr → Aussehen» (wie das Gerät, hell oder dunkel) und deine Angaben zur Person mit einer Zeile pro Angabe."
 }
